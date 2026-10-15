@@ -3,3 +3,10 @@ __pycache__/
 artifacts/
 *.zip
 .env
+.env.*
+!.env.example
+.mypy_cache/
+xlsx_files/
+queries.json
+sample_submission.csv
+*.pdf

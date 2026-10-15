@@ -1,0 +1,5 @@
+# Runtime: Python >= 3.12
+# This project uses only the Python standard library.
+# No third-party packages are required for solving, evaluation or tests.
+# Optional: pip install -r requirements.txt (installs no packages).
+# Docker uses python:3.12-slim; no GPU or local model dependencies.

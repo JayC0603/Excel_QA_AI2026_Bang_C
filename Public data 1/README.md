@@ -55,6 +55,7 @@ Public data 1/
 ├── main.py                    # CLI, lịch xử lý, deadline, CSV
 ├── evaluate.py                # Đánh giá exact match
 ├── benchmark.py               # Đo nhiều lượt/cấu hình
+├── requirements.txt           # Không có dependency bên ngoài
 ├── README.md
 ├── PREPROCESS_REVIEW.md        # Trường hợp biên và giới hạn
 ├── solver/
@@ -82,6 +83,7 @@ Public data 1/
 - Python **3.12 trở lên** theo môi trường dự án.
 - Máy phát triển đã chạy bằng Python **3.14.6**; Dockerfile sử dụng Python **3.12**.
 - Chương trình chỉ dùng **thư viện chuẩn Python**: không cần `pip install`, `pandas`, `openpyxl`, Office hoặc GPU.
+- `requirements.txt` chỉ chứa ghi chú, không liệt kê gói bên ngoài. Lệnh `python -m pip install -r requirements.txt` là tùy chọn và không cài thêm gói.
 - Cần mạng tới API, key hợp lệ, quyền gọi model và số dư/hạn mức phù hợp khi thử nghiệm thật.
 
 Kiểm tra Python:
