@@ -1,0 +1,5 @@
+*
+!Dockerfile
+!main.py
+!solver/
+!solver/*.py
